@@ -1,0 +1,32 @@
+﻿# Ficheros sensibles Firebase (NO subir)
+google-services.json
+GoogleService-Info.plist
+# Propiedades locales Android
+local.properties
+# Herramientas Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/coverage/
+# Compilaciones
+/build/
+**/build/
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+# Gradle
+.gradle/
+**/.gradle/
+# Sistema
+.DS_Store
+*.log
+*.class
+*.pyc
+# Documentos (no son codigo)
+*.pdf
+*.pptx
+*.docx
